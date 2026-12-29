@@ -4,11 +4,14 @@
   "package": "net.cyberflame.viewmodel.mixin",
   "compatibilityLevel": "JAVA_25",
   "mixins": [
-    "MixinHeldItemRenderer"
   ],
   "client": [
+    "MixinHeldItemRenderer"
   ],
   "injectors": {
     "defaultRequire": 1
+  },
+  "mixinextras": {
+    "minVersion": "0.5.0"
   }
 }

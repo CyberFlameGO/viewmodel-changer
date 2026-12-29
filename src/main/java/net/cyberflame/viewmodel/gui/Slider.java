@@ -2,7 +2,6 @@ package net.cyberflame.viewmodel.gui;
 
 import net.cyberflame.viewmodel.settings.FloatSetting;
 import net.minecraft.client.gui.GuiGraphicsExtractor;
-import net.minecraft.util.Mth;
 import org.jetbrains.annotations.Contract;
 import org.jspecify.annotations.NonNull;
 
@@ -41,7 +40,7 @@ public class Slider implements ViewmodelGuiObj {
         // If your scroll direction feels inverted, uncomment the next line:
         // delta = -delta;
 
-        this.setting.setValue(Mth.clamp(this.setting.getValue() + delta * 0.1f, this.min, this.max));
+        this.setting.setValue(Math.clamp(this.setting.getValue() + delta * 0.1f, this.min, this.max));
     }
 
 

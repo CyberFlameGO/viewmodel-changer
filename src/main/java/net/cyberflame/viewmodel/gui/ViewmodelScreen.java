@@ -34,9 +34,12 @@ public class ViewmodelScreen extends Screen {
     }
 
     @Override
-    public final void extractRenderState(GuiGraphicsExtractor context, int mouseX, int mouseY, float delta) {
+    public final void extractRenderState(GuiGraphicsExtractor context) {
         context.fill(0, 0, this.width, this.height, 0xAA000000); // semi-transparent black
+        int mouseX = context.mouseX();
+        int mouseY = context.mouseY();
         this.objs.forEach(obj -> obj.render(context, mouseX, mouseY));
+        super.extractRenderState(context);
     }
 
     @Override
